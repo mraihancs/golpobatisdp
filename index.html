@@ -1,0 +1,1685 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="গল্পবাতি — LED Cork Bottle Lights Bangladesh. Fairy String Lights, Home Decor, Gift. Cash on Delivery সারা বাংলাদেশে।"
+    />
+    <meta
+      name="keywords"
+      content="LED Cork Bottle Light Bangladesh, Fairy String Light, Room Decoration Light, গল্পবাতি, Golpo-Bati, Warm White Bottle Light, Birthday Gift Dhaka"
+    />
+    <meta
+      property="og:title"
+      content="গল্পবাতি | Golpo-Bati — LED Cork Bottle Lights"
+    />
+    <meta
+      property="og:description"
+      content="আলোয় ভরা মুহূর্তের দোকান 🍾✨ LED Cork Bottle Fairy Lights — Home Decor & Gift Bangladesh"
+    />
+    <title>গল্পবাতি | Golpo-Bati — LED Cork Bottle Lights Bangladesh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Hind+Siliguri:wght@300;400;600&family=IM+Fell+English:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --crimson: #8b0000;
+        --crimson-light: #cc1a00;
+        --crimson-deep: #1c0202;
+        --gold: #ffd700;
+        --gold-light: #ffe566;
+        --gold-dark: #ff8c00;
+        --amber: #ff6b00;
+        --cream: #fff8e7;
+        --cream-dark: #f0e8d0;
+        --text-dark: #1a0000;
+        --text-muted: #8b5a3a;
+        --bg-dark: #0d0000;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Hind Siliguri", sans-serif;
+        background: var(--bg-dark);
+        color: var(--cream);
+        overflow-x: hidden;
+        cursor: default;
+      }
+
+      /* ── CUSTOM CURSOR ── */
+      .cursor {
+        width: 12px;
+        height: 12px;
+        background: var(--gold);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition:
+          transform 0.1s,
+          background 0.2s;
+        mix-blend-mode: difference;
+      }
+
+      /* ── NAV ── */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.2rem 4rem;
+        background: rgba(13, 0, 0, 0.85);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(139, 0, 0, 0.4);
+        transition: all 0.3s;
+      }
+      nav.scrolled {
+        padding: 0.8rem 4rem;
+        background: rgba(13, 0, 0, 0.97);
+        border-bottom-color: rgba(255, 215, 0, 0.2);
+      }
+      .nav-logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.4rem;
+        font-weight: 900;
+        color: var(--gold);
+        letter-spacing: 0.05em;
+        text-decoration: none;
+      }
+      .nav-logo span {
+        color: var(--cream);
+        font-weight: 400;
+        font-size: 0.85rem;
+        display: block;
+        letter-spacing: 0.2em;
+      }
+      .nav-links {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+      }
+      .nav-links a {
+        color: var(--cream-dark);
+        text-decoration: none;
+        font-size: 0.9rem;
+        letter-spacing: 0.08em;
+        transition: color 0.2s;
+        font-family: "Hind Siliguri", sans-serif;
+      }
+      .nav-links a:hover {
+        color: var(--gold);
+      }
+      .nav-cta {
+        background: var(--gold);
+        color: var(--text-dark) !important;
+        padding: 0.5rem 1.4rem !important;
+        border-radius: 2px;
+        font-weight: 600 !important;
+        transition:
+          background 0.2s,
+          transform 0.15s !important;
+      }
+      .nav-cta:hover {
+        background: var(--gold-light) !important;
+        transform: scale(1.04) !important;
+        color: var(--text-dark) !important;
+      }
+
+      /* ── HERO ── */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        padding: 8rem 2rem 4rem;
+        background: radial-gradient(
+          ellipse 80% 80% at 50% 60%,
+          #2a0505 0%,
+          #140101 50%,
+          #0d0000 100%
+        );
+      }
+
+      /* Animated particles */
+      .particles {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .particle {
+        position: absolute;
+        border-radius: 50%;
+        background: var(--gold);
+        animation: float-up linear infinite;
+        opacity: 0;
+      }
+      @keyframes float-up {
+        0% {
+          transform: translateY(0) scale(1);
+          opacity: 0;
+        }
+        10% {
+          opacity: 0.8;
+        }
+        90% {
+          opacity: 0.4;
+        }
+        100% {
+          transform: translateY(-100vh) scale(0.3);
+          opacity: 0;
+        }
+      }
+
+      /* Bottle SVG hero illustration */
+      .hero-bottle {
+        position: absolute;
+        right: 6%;
+        top: 50%;
+        transform: translateY(-50%);
+        width: min(360px, 38vw);
+        animation: bottle-glow 3s ease-in-out infinite alternate;
+        opacity: 0.92;
+      }
+      @keyframes bottle-glow {
+        0% {
+          filter: drop-shadow(0 0 18px rgba(255, 215, 0, 0.35));
+        }
+        100% {
+          filter: drop-shadow(0 0 40px rgba(255, 107, 0, 0.5));
+        }
+      }
+
+      .hero-content {
+        max-width: 620px;
+        position: relative;
+        z-index: 2;
+        animation: fade-up 0.9s ease both;
+      }
+      @keyframes fade-up {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero-badge {
+        display: inline-block;
+        background: rgba(139, 0, 0, 0.5);
+        border: 1px solid rgba(255, 215, 0, 0.35);
+        color: var(--gold);
+        font-size: 0.72rem;
+        letter-spacing: 0.25em;
+        padding: 0.35rem 1rem;
+        border-radius: 2px;
+        margin-bottom: 1.5rem;
+        text-transform: uppercase;
+        animation: fade-up 0.9s 0.1s ease both;
+      }
+
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 7vw, 5.5rem);
+        font-weight: 900;
+        line-height: 1.05;
+        color: var(--gold);
+        letter-spacing: -0.01em;
+        animation: fade-up 0.9s 0.2s ease both;
+      }
+      .hero-title .sub {
+        font-family: "IM Fell English", serif;
+        font-style: italic;
+        font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+        color: var(--cream-dark);
+        display: block;
+        margin-top: 0.4rem;
+        letter-spacing: 0.15em;
+        font-weight: 400;
+      }
+
+      .hero-desc {
+        margin: 1.8rem 0 2.5rem;
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: rgba(255, 232, 195, 0.85);
+        animation: fade-up 0.9s 0.35s ease both;
+      }
+
+      .hero-actions {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        animation: fade-up 0.9s 0.45s ease both;
+      }
+      .btn-primary {
+        background: var(--gold);
+        color: var(--text-dark);
+        padding: 0.9rem 2.2rem;
+        font-family: "Hind Siliguri", sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        border: none;
+        border-radius: 2px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.2s;
+        letter-spacing: 0.05em;
+      }
+      .btn-primary:hover {
+        background: var(--gold-light);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(255, 215, 0, 0.3);
+      }
+      .btn-secondary {
+        background: transparent;
+        color: var(--gold);
+        padding: 0.9rem 2.2rem;
+        font-family: "Hind Siliguri", sans-serif;
+        font-size: 1rem;
+        border: 1px solid rgba(255, 215, 0, 0.5);
+        border-radius: 2px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.2s;
+        letter-spacing: 0.05em;
+      }
+      .btn-secondary:hover {
+        border-color: var(--gold);
+        background: rgba(255, 215, 0, 0.08);
+      }
+
+      .hero-stats {
+        display: flex;
+        gap: 2.5rem;
+        margin-top: 3rem;
+        animation: fade-up 0.9s 0.55s ease both;
+      }
+      .stat {
+        text-align: center;
+      }
+      .stat-num {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--gold);
+      }
+      .stat-label {
+        font-size: 0.75rem;
+        color: rgba(255, 232, 195, 0.6);
+        letter-spacing: 0.1em;
+        display: block;
+        margin-top: 0.15rem;
+      }
+
+      /* ── SECTION BASE ── */
+      section {
+        padding: 6rem 2rem;
+      }
+      .container {
+        max-width: 1160px;
+        margin: 0 auto;
+      }
+      .section-label {
+        font-size: 0.72rem;
+        letter-spacing: 0.3em;
+        color: var(--gold);
+        text-transform: uppercase;
+        display: block;
+        margin-bottom: 0.8rem;
+      }
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 700;
+        color: var(--cream);
+        line-height: 1.15;
+        margin-bottom: 1.2rem;
+      }
+      .section-title em {
+        color: var(--gold);
+        font-style: normal;
+      }
+      .divider {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 1.2rem 0 3rem;
+      }
+      .divider-line {
+        flex: 1;
+        height: 1px;
+        background: rgba(139, 0, 0, 0.5);
+      }
+      .divider-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--gold);
+      }
+
+      /* ── PRODUCTS ── */
+      .products-section {
+        background: linear-gradient(
+          180deg,
+          #0d0000 0%,
+          #180303 50%,
+          #0d0000 100%
+        );
+        border-top: 1px solid rgba(139, 0, 0, 0.3);
+        border-bottom: 1px solid rgba(139, 0, 0, 0.3);
+      }
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        margin-top: 3rem;
+      }
+      .product-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(139, 0, 0, 0.35);
+        border-radius: 4px;
+        padding: 2rem 1.8rem;
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .product-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 50% 0%,
+          rgba(139, 0, 0, 0.15),
+          transparent 70%
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      .product-card:hover {
+        border-color: rgba(255, 215, 0, 0.4);
+        transform: translateY(-4px);
+        box-shadow: 0 12px 40px rgba(139, 0, 0, 0.25);
+      }
+      .product-card:hover::before {
+        opacity: 1;
+      }
+      .product-icon {
+        font-size: 2.8rem;
+        margin-bottom: 1.2rem;
+        display: block;
+        animation: twinkle 2.5s ease-in-out infinite;
+      }
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.6;
+        }
+      }
+      .product-card:nth-child(2) .product-icon {
+        animation-delay: 0.5s;
+      }
+      .product-card:nth-child(3) .product-icon {
+        animation-delay: 1s;
+      }
+      .product-card:nth-child(4) .product-icon {
+        animation-delay: 1.5s;
+      }
+      .product-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--cream);
+        margin-bottom: 0.6rem;
+      }
+      .product-desc {
+        font-size: 0.88rem;
+        color: rgba(255, 232, 195, 0.65);
+        line-height: 1.7;
+        margin-bottom: 1.2rem;
+      }
+      .product-price {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--gold);
+      }
+      .product-price span {
+        font-size: 0.75rem;
+        color: rgba(255, 232, 195, 0.5);
+        font-family: "Hind Siliguri", sans-serif;
+        font-weight: 400;
+        margin-left: 0.4rem;
+      }
+      .product-tag {
+        position: absolute;
+        top: 1.2rem;
+        right: 1.2rem;
+        background: var(--crimson);
+        color: var(--gold-light);
+        font-size: 0.65rem;
+        letter-spacing: 0.15em;
+        padding: 0.25rem 0.6rem;
+        border-radius: 2px;
+        text-transform: uppercase;
+      }
+      .product-order-btn {
+        display: block;
+        margin-top: 1.4rem;
+        text-align: center;
+        background: transparent;
+        border: 1px solid rgba(255, 215, 0, 0.4);
+        color: var(--gold);
+        padding: 0.6rem;
+        font-size: 0.85rem;
+        border-radius: 2px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.2s;
+        font-family: "Hind Siliguri", sans-serif;
+        letter-spacing: 0.08em;
+      }
+      .product-order-btn:hover {
+        background: var(--gold);
+        color: var(--text-dark);
+      }
+
+      /* ── WHY US ── */
+      .why-section {
+        background: #0d0000;
+      }
+      .why-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+      .why-card {
+        text-align: center;
+        padding: 2.2rem 1.5rem;
+        background: rgba(139, 0, 0, 0.08);
+        border: 1px solid rgba(139, 0, 0, 0.25);
+        border-radius: 4px;
+        transition: all 0.3s;
+      }
+      .why-card:hover {
+        background: rgba(139, 0, 0, 0.15);
+        border-color: rgba(255, 215, 0, 0.3);
+        transform: translateY(-3px);
+      }
+      .why-icon {
+        font-size: 2.2rem;
+        margin-bottom: 1rem;
+        display: block;
+      }
+      .why-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.05rem;
+        color: var(--gold);
+        margin-bottom: 0.6rem;
+        font-weight: 700;
+      }
+      .why-text {
+        font-size: 0.85rem;
+        color: rgba(255, 232, 195, 0.6);
+        line-height: 1.7;
+      }
+
+      /* ── HOW IT WORKS ── */
+      .how-section {
+        background: linear-gradient(135deg, #180303 0%, #0d0000 100%);
+        border-top: 1px solid rgba(139, 0, 0, 0.3);
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 0;
+        margin-top: 3rem;
+        position: relative;
+      }
+      .steps::before {
+        content: "";
+        position: absolute;
+        top: 2.5rem;
+        left: 12%;
+        right: 12%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 215, 0, 0.3),
+          transparent
+        );
+      }
+      .step {
+        text-align: center;
+        padding: 2rem 1.5rem;
+        position: relative;
+      }
+      .step-num {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(139, 0, 0, 0.4);
+        border: 2px solid rgba(255, 215, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.2rem;
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--gold);
+        position: relative;
+        z-index: 1;
+      }
+      .step-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1rem;
+        color: var(--cream);
+        margin-bottom: 0.5rem;
+        font-weight: 700;
+      }
+      .step-text {
+        font-size: 0.82rem;
+        color: rgba(255, 232, 195, 0.55);
+        line-height: 1.7;
+      }
+
+      /* ── TESTIMONIALS ── */
+      .reviews-section {
+        background: #0d0000;
+      }
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        margin-top: 3rem;
+      }
+      .review-card {
+        background: rgba(255, 255, 255, 0.025);
+        border: 1px solid rgba(139, 0, 0, 0.3);
+        border-radius: 4px;
+        padding: 1.8rem;
+        transition: all 0.3s;
+      }
+      .review-card:hover {
+        border-color: rgba(255, 215, 0, 0.25);
+        transform: translateY(-2px);
+      }
+      .review-stars {
+        color: var(--gold);
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+        letter-spacing: 0.1em;
+      }
+      .review-text {
+        font-family: "IM Fell English", serif;
+        font-style: italic;
+        font-size: 0.95rem;
+        color: rgba(255, 232, 195, 0.82);
+        line-height: 1.8;
+        margin-bottom: 1.2rem;
+      }
+      .review-author {
+        font-size: 0.8rem;
+        color: var(--gold);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .review-location {
+        font-size: 0.72rem;
+        color: rgba(255, 232, 195, 0.4);
+        margin-top: 0.2rem;
+      }
+
+      /* ── ORDER / CTA ── */
+      .order-section {
+        background: radial-gradient(
+          ellipse 100% 100% at 50% 50%,
+          #250404 0%,
+          #0d0000 70%
+        );
+        border-top: 1px solid rgba(139, 0, 0, 0.4);
+        text-align: center;
+        padding: 7rem 2rem;
+      }
+      .order-section .section-title {
+        font-size: clamp(2rem, 4.5vw, 3.5rem);
+        margin-bottom: 1rem;
+      }
+      .order-desc {
+        font-size: 1rem;
+        color: rgba(255, 232, 195, 0.7);
+        max-width: 520px;
+        margin: 0 auto 2.5rem;
+        line-height: 1.8;
+      }
+      .order-form {
+        display: flex;
+        gap: 0;
+        max-width: 480px;
+        margin: 0 auto 1.5rem;
+        border: 1px solid rgba(255, 215, 0, 0.4);
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .order-input {
+        flex: 1;
+        background: rgba(255, 255, 255, 0.05);
+        border: none;
+        color: var(--cream);
+        padding: 0.9rem 1.2rem;
+        font-family: "Hind Siliguri", sans-serif;
+        font-size: 0.9rem;
+        outline: none;
+      }
+      .order-input::placeholder {
+        color: rgba(255, 232, 195, 0.35);
+      }
+      .order-submit {
+        background: var(--gold);
+        border: none;
+        color: var(--text-dark);
+        padding: 0.9rem 1.8rem;
+        font-family: "Hind Siliguri", sans-serif;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        transition: background 0.2s;
+        white-space: nowrap;
+      }
+      .order-submit:hover {
+        background: var(--gold-light);
+      }
+      .order-note {
+        font-size: 0.78rem;
+        color: rgba(255, 232, 195, 0.4);
+        letter-spacing: 0.08em;
+      }
+      .whatsapp-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        background: #25d366;
+        color: #fff;
+        padding: 0.85rem 2rem;
+        border-radius: 3px;
+        text-decoration: none;
+        font-family: "Hind Siliguri", sans-serif;
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin-top: 1rem;
+        transition: all 0.2s;
+      }
+      .whatsapp-btn:hover {
+        background: #1ebe59;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: #080000;
+        border-top: 1px solid rgba(139, 0, 0, 0.35);
+        padding: 3.5rem 2rem 2rem;
+      }
+      .footer-inner {
+        max-width: 1160px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 3rem;
+      }
+      .footer-brand {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        font-weight: 900;
+        color: var(--gold);
+        margin-bottom: 0.8rem;
+      }
+      .footer-brand span {
+        font-family: "Hind Siliguri", sans-serif;
+        font-size: 0.75rem;
+        color: rgba(255, 232, 195, 0.4);
+        letter-spacing: 0.2em;
+        display: block;
+        font-weight: 400;
+      }
+      .footer-about {
+        font-size: 0.83rem;
+        color: rgba(255, 232, 195, 0.5);
+        line-height: 1.8;
+        margin-top: 0.8rem;
+        max-width: 320px;
+      }
+      .footer-heading {
+        font-family: "Playfair Display", serif;
+        font-size: 0.9rem;
+        color: var(--gold);
+        margin-bottom: 1.2rem;
+        letter-spacing: 0.1em;
+        font-weight: 700;
+      }
+      .footer-links {
+        list-style: none;
+      }
+      .footer-links li {
+        margin-bottom: 0.6rem;
+      }
+      .footer-links a {
+        color: rgba(255, 232, 195, 0.5);
+        text-decoration: none;
+        font-size: 0.83rem;
+        transition: color 0.2s;
+      }
+      .footer-links a:hover {
+        color: var(--gold);
+      }
+      .footer-contact p {
+        font-size: 0.83rem;
+        color: rgba(255, 232, 195, 0.5);
+        margin-bottom: 0.5rem;
+      }
+      .footer-contact a {
+        color: var(--gold);
+        text-decoration: none;
+      }
+      .footer-bottom {
+        max-width: 1160px;
+        margin: 3rem auto 0;
+        padding-top: 1.5rem;
+        border-top: 1px solid rgba(139, 0, 0, 0.25);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .footer-bottom p {
+        font-size: 0.75rem;
+        color: rgba(255, 232, 195, 0.3);
+      }
+      .footer-social {
+        display: flex;
+        gap: 1rem;
+      }
+      .social-link {
+        width: 34px;
+        height: 34px;
+        border: 1px solid rgba(139, 0, 0, 0.4);
+        border-radius: 2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgba(255, 232, 195, 0.5);
+        text-decoration: none;
+        font-size: 0.75rem;
+        transition: all 0.2s;
+      }
+      .social-link:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+      }
+
+      /* ── FLOATING WHATSAPP ── */
+      .float-wa {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 58px;
+        height: 58px;
+        background: #25d366;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+        z-index: 999;
+        text-decoration: none;
+        font-size: 1.6rem;
+        transition: all 0.25s;
+        animation: pulse-wa 2.5s ease-in-out infinite;
+      }
+      @keyframes pulse-wa {
+        0%,
+        100% {
+          box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+        }
+        50% {
+          box-shadow:
+            0 6px 32px rgba(37, 211, 102, 0.7),
+            0 0 0 8px rgba(37, 211, 102, 0.12);
+        }
+      }
+      .float-wa:hover {
+        transform: scale(1.12);
+      }
+
+      /* ── SCROLL REVEAL ── */
+      .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* ── HAMBURGER / MOBILE ── */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 4px;
+      }
+      .hamburger span {
+        width: 24px;
+        height: 2px;
+        background: var(--cream);
+        display: block;
+        transition: all 0.3s;
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          padding: 1rem 1.5rem;
+        }
+        nav.scrolled {
+          padding: 0.7rem 1.5rem;
+        }
+        .hamburger {
+          display: flex;
+        }
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: rgba(13, 0, 0, 0.98);
+          flex-direction: column;
+          padding: 1.5rem;
+          gap: 1.2rem;
+          border-bottom: 1px solid rgba(139, 0, 0, 0.4);
+        }
+        .nav-links.open {
+          display: flex;
+        }
+        .hero-bottle {
+          display: none;
+        }
+        .hero-content {
+          max-width: 100%;
+        }
+        .hero-stats {
+          gap: 1.5rem;
+        }
+        .footer-inner {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .steps::before {
+          display: none;
+        }
+        .order-form {
+          flex-direction: column;
+          border-radius: 3px;
+        }
+        .order-input {
+          border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- Floating WhatsApp -->
+    <a
+      href="https://wa.me/8801560067719?text=আমি%20গল্পবাতি%20থেকে%20LED%20Bottle%20Light%20order%20করতে%20চাই"
+      class="float-wa"
+      target="_blank"
+      title="WhatsApp Order"
+      >💬</a
+    >
+
+    <!-- ── NAVIGATION ── -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">গল্পবাতি <span>GOLPO-BATI</span></a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#why">কেন আমরা</a></li>
+        <li><a href="#how">কিভাবে অর্ডার</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#order" class="nav-cta">Order Now ✦</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="hero" id="home">
+      <div class="particles" id="particles"></div>
+
+      <!-- Bottle illustration -->
+      <svg
+        class="hero-bottle"
+        viewBox="0 0 280 480"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <radialGradient id="hg1" cx="35%" cy="25%" r="72%">
+            <stop offset="0%" stop-color="#FFE8D0" stop-opacity="0.48" />
+            <stop offset="65%" stop-color="#D4906A" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="#9C5840" stop-opacity="0.1" />
+          </radialGradient>
+          <linearGradient id="hs1" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#8B0000" stop-opacity="0.55" />
+            <stop offset="18%" stop-color="#FFE8D0" stop-opacity="0.18" />
+            <stop offset="50%" stop-color="#FFF8E7" stop-opacity="0.10" />
+            <stop offset="82%" stop-color="#FFCCA0" stop-opacity="0.20" />
+            <stop offset="100%" stop-color="#6B0000" stop-opacity="0.58" />
+          </linearGradient>
+          <radialGradient id="hld" cx="35%" cy="30%" r="60%">
+            <stop offset="0%" stop-color="#FFFDE0" />
+            <stop offset="45%" stop-color="#FFD700" />
+            <stop offset="100%" stop-color="#FF6B00" />
+          </radialGradient>
+          <radialGradient id="hlh" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FFD700" stop-opacity="0.9" />
+            <stop offset="55%" stop-color="#FF4500" stop-opacity="0.3" />
+            <stop offset="100%" stop-color="#8B0000" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <!-- Glow halo -->
+        <ellipse
+          cx="140"
+          cy="290"
+          rx="115"
+          ry="180"
+          fill="url(#hlh)"
+          opacity="0.25"
+        />
+        <!-- Cork -->
+        <rect x="100" y="28" width="80" height="11" rx="5" fill="#5C2E00" />
+        <rect x="95" y="38" width="90" height="22" rx="6" fill="#8B5A2B" />
+        <rect x="99" y="41" width="82" height="16" rx="4" fill="#A07848" />
+        <!-- Cork grain -->
+        <line
+          x1="110"
+          y1="42"
+          x2="110"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <line
+          x1="122"
+          y1="42"
+          x2="122"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <line
+          x1="134"
+          y1="42"
+          x2="134"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <line
+          x1="146"
+          y1="42"
+          x2="146"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <line
+          x1="158"
+          y1="42"
+          x2="158"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <line
+          x1="170"
+          y1="42"
+          x2="170"
+          y2="56"
+          stroke="#5C2E00"
+          stroke-width="1.2"
+          opacity="0.5"
+        />
+        <!-- Wire top -->
+        <path
+          d="M140 28 C137 16 146 4 140 -6"
+          stroke="#8B6030"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          fill="none"
+        />
+        <!-- Neck -->
+        <path d="M108 60 L103 94 L177 94 L172 60 Z" fill="url(#hg1)" />
+        <path
+          d="M108 60 L103 94 L177 94 L172 60 Z"
+          fill="url(#hs1)"
+          opacity="0.55"
+        />
+        <path
+          d="M111 61 L108 93 L120 93 L123 61 Z"
+          fill="white"
+          opacity="0.15"
+        />
+        <!-- Shoulder -->
+        <path
+          d="M103 94 Q82 108 76 128 L204 128 Q198 108 177 94 Z"
+          fill="url(#hg1)"
+        />
+        <path
+          d="M103 94 Q82 108 76 128 L204 128 Q198 108 177 94 Z"
+          fill="url(#hs1)"
+          opacity="0.55"
+        />
+        <!-- Body -->
+        <path
+          d="M76 128 L68 430 Q68 450 86 450 L194 450 Q212 450 212 430 L204 128 Z"
+          fill="url(#hg1)"
+        />
+        <path
+          d="M76 128 L68 430 Q68 450 86 450 L194 450 Q212 450 212 430 L204 128 Z"
+          fill="url(#hs1)"
+          opacity="0.62"
+        />
+        <path
+          d="M76 128 L68 430 Q68 450 86 450 L194 450 Q212 450 212 430 L204 128 Z"
+          fill="none"
+          stroke="#CC2200"
+          stroke-width="1.2"
+          opacity="0.45"
+        />
+        <!-- Left highlight -->
+        <path
+          d="M79 130 L74 424 Q74 440 84 442 L90 440 L88 130 Z"
+          fill="white"
+          opacity="0.18"
+        />
+        <!-- Red inner tint -->
+        <path
+          d="M84 132 L78 424 Q78 443 88 444 L192 444 Q202 443 202 424 L196 132 Z"
+          fill="#8B0000"
+          opacity="0.07"
+        />
+        <!-- Base -->
+        <rect
+          x="68"
+          y="442"
+          width="144"
+          height="14"
+          rx="7"
+          fill="#7A3A00"
+          opacity="0.5"
+        />
+        <!-- Wire paths -->
+        <path
+          d="M140 62 C148 82 118 100 145 118 C165 132 120 152 146 170 C164 184 116 206 142 224 C160 238 112 260 140 278 C158 290 110 314 136 332 C154 346 108 370 132 388 C148 400 132 418 136 430"
+          fill="none"
+          stroke="#C8A060"
+          stroke-width="1.4"
+          opacity="0.65"
+        />
+        <path
+          d="M135 75 C115 94 162 110 128 132 C106 147 158 166 126 188 C104 202 158 222 124 246 C102 260 156 282 120 306 C100 320 152 344 120 366 C104 378 136 404 130 420"
+          fill="none"
+          stroke="#A88040"
+          stroke-width="1.1"
+          opacity="0.5"
+        />
+        <path
+          d="M146 85 C170 108 108 124 165 148 C188 160 108 186 164 206 C186 216 108 244 164 264 C186 274 108 304 162 326 C178 338 114 364 160 386"
+          fill="none"
+          stroke="#988030"
+          stroke-width="0.9"
+          opacity="0.4"
+        />
+        <!-- LEDs -->
+        <ellipse cx="145" cy="118" rx="14" ry="14" fill="url(#hlh)" />
+        <circle cx="145" cy="118" r="5" fill="url(#hld)" />
+        <circle cx="145" cy="118" r="2.2" fill="#FFFDE0" />
+        <ellipse cx="118" cy="152" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="118" cy="152" r="4" fill="url(#hld)" />
+        <circle cx="118" cy="152" r="1.8" fill="#FFFDE0" />
+        <ellipse cx="146" cy="170" rx="16" ry="16" fill="url(#hlh)" />
+        <circle cx="146" cy="170" r="5.5" fill="url(#hld)" />
+        <circle cx="146" cy="170" r="2.5" fill="#FFFDE0" />
+        <ellipse cx="120" cy="206" rx="12" ry="12" fill="url(#hlh)" />
+        <circle cx="120" cy="206" r="4.2" fill="url(#hld)" />
+        <circle cx="120" cy="206" r="1.9" fill="#FFFDE0" />
+        <ellipse cx="164" cy="206" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="164" cy="206" r="3.8" fill="url(#hld)" />
+        <circle cx="164" cy="206" r="1.7" fill="#FFFDE0" />
+        <ellipse cx="142" cy="224" rx="14" ry="14" fill="url(#hlh)" />
+        <circle cx="142" cy="224" r="4.8" fill="url(#hld)" />
+        <circle cx="142" cy="224" r="2.1" fill="#FFFDE0" />
+        <ellipse cx="112" cy="260" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="112" cy="260" r="3.8" fill="url(#hld)" />
+        <circle cx="112" cy="260" r="1.7" fill="#FFFDE0" />
+        <ellipse cx="156" cy="264" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="156" cy="264" r="3.8" fill="url(#hld)" />
+        <circle cx="156" cy="264" r="1.7" fill="#FFFDE0" />
+        <ellipse cx="140" cy="278" rx="13" ry="13" fill="url(#hlh)" />
+        <circle cx="140" cy="278" r="4.5" fill="url(#hld)" />
+        <circle cx="140" cy="278" r="2" fill="#FFFDE0" />
+        <ellipse cx="108" cy="314" rx="10" ry="10" fill="url(#hlh)" />
+        <circle cx="108" cy="314" r="3.5" fill="url(#hld)" />
+        <circle cx="108" cy="314" r="1.5" fill="#FFFDE0" />
+        <ellipse cx="162" cy="326" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="162" cy="326" r="3.8" fill="url(#hld)" />
+        <circle cx="162" cy="326" r="1.7" fill="#FFFDE0" />
+        <ellipse cx="136" cy="332" rx="12" ry="12" fill="url(#hlh)" />
+        <circle cx="136" cy="332" r="4.2" fill="url(#hld)" />
+        <circle cx="136" cy="332" r="1.9" fill="#FFFDE0" />
+        <ellipse cx="160" cy="386" rx="11" ry="11" fill="url(#hlh)" />
+        <circle cx="160" cy="386" r="3.8" fill="url(#hld)" />
+        <circle cx="160" cy="386" r="1.7" fill="#FFFDE0" />
+        <ellipse cx="132" cy="388" rx="10" ry="10" fill="url(#hlh)" />
+        <circle cx="132" cy="388" r="3.5" fill="url(#hld)" />
+        <circle cx="132" cy="388" r="1.5" fill="#FFFDE0" />
+        <!-- Stray wires -->
+        <path
+          d="M212 434 C234 428 252 440 266 428"
+          fill="none"
+          stroke="#C8A060"
+          stroke-width="1.1"
+          opacity="0.5"
+        />
+        <path
+          d="M68 434 C46 428 28 440 14 428"
+          fill="none"
+          stroke="#A88040"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <ellipse cx="266" cy="428" rx="8" ry="8" fill="url(#hlh)" />
+        <circle cx="266" cy="428" r="3" fill="url(#hld)" />
+        <circle cx="266" cy="428" r="1.3" fill="#FFFDE0" />
+        <ellipse cx="14" cy="428" rx="8" ry="8" fill="url(#hlh)" />
+        <circle cx="14" cy="428" r="3" fill="url(#hld)" />
+        <circle cx="14" cy="428" r="1.3" fill="#FFFDE0" />
+      </svg>
+
+      <div class="hero-content">
+        <span class="hero-badge">🍾 Bangladesh's Favourite LED Decor Shop</span>
+        <h1 class="hero-title">
+          গল্পবাতি
+          <em class="sub">light up your moments</em>
+        </h1>
+        <p class="hero-desc">
+          কাচের বোতলে উষ্ণ Fairy Lights — ঘর সাজাও, মন জুড়াও।<br />
+          LED Cork Bottle Lights · Warm White Fairy String Lights<br />
+          Cash on Delivery · সারা বাংলাদেশে Delivery
+        </p>
+        <div class="hero-actions">
+          <a href="#order" class="btn-primary">✦ Order করো এখনই</a>
+          <a href="#products" class="btn-secondary">Products দেখো →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">500+</div>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num">৳299</div>
+            <span class="stat-label">Starting From</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num">48hr</div>
+            <span class="stat-label">Fast Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PRODUCTS ── -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <span class="section-label reveal">✦ Our Collection</span>
+        <h2 class="section-title reveal">আমাদের <em>Products</em></h2>
+        <div class="divider reveal">
+          <div class="divider-line"></div>
+          <div class="divider-dot"></div>
+          <div class="divider-line"></div>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <span class="product-tag">Best Seller</span>
+            <span class="product-icon">🍾</span>
+            <div class="product-name">Mini Cork Bottle Light</div>
+            <p class="product-desc">
+              ছোট্ট কাচের বোতলে warm white LED fairy lights। Bedroom table-এ বা
+              shelf-এ রাখার জন্য পারফেক্ট।
+            </p>
+            <div class="product-price">৳ ২৯৯ <span>/ piece</span></div>
+            <a href="#order" class="product-order-btn">Order করো →</a>
+          </div>
+          <div class="product-card reveal">
+            <span class="product-tag">Popular</span>
+            <span class="product-icon">✨</span>
+            <div class="product-name">Large Cork Bottle Light</div>
+            <p class="product-desc">
+              বড় wine bottle style-এ LED string lights। ঘরের যেকোনো কোণে সুন্দর
+              ambient lighting দেয়।
+            </p>
+            <div class="product-price">৳ ৪৪৯ <span>/ piece</span></div>
+            <a href="#order" class="product-order-btn">Order করো →</a>
+          </div>
+          <div class="product-card reveal">
+            <span class="product-tag">Gift Ready</span>
+            <span class="product-icon">🎁</span>
+            <div class="product-name">Gift Pack (2 Bottles)</div>
+            <p class="product-desc">
+              দুটো বোতল সুন্দর gift box-এ। Birthday, Anniversary, Valentine — সব
+              occasion-এ perfect gift।
+            </p>
+            <div class="product-price">৳ ৫৯৯ <span>/ set</span></div>
+            <a href="#order" class="product-order-btn">Order করো →</a>
+          </div>
+          <div class="product-card reveal">
+            <span class="product-icon">🏠</span>
+            <div class="product-name">Room Decor Pack (3 Bottles)</div>
+            <p class="product-desc">
+              তিনটে বিভিন্ন আকারের বোতল মিলিয়ে পুরো room-এ fairy light vibe
+              তৈরি করো।
+            </p>
+            <div class="product-price">৳ ৯৯৯ <span>/ set</span></div>
+            <a href="#order" class="product-order-btn">Order করো →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY US ── -->
+    <section class="why-section" id="why">
+      <div class="container">
+        <span class="section-label reveal">✦ কেন গল্পবাতি</span>
+        <h2 class="section-title reveal">আমাদের <em>বিশেষত্ব</em></h2>
+        <div class="divider reveal">
+          <div class="divider-line"></div>
+          <div class="divider-dot"></div>
+          <div class="divider-line"></div>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span class="why-icon">💛</span>
+            <div class="why-title">Premium Quality LED</div>
+            <p class="why-text">
+              দীর্ঘস্থায়ী warm white LED — চোখে আরামদায়ক, ঘরে আনে উষ্ণ পরিবেশ।
+            </p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon">🚚</span>
+            <div class="why-title">Cash on Delivery</div>
+            <p class="why-text">
+              সারা বাংলাদেশে Cash on Delivery। আগে product দেখো, তারপর টাকা দাও।
+            </p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon">⚡</span>
+            <div class="why-title">Fast Delivery</div>
+            <p class="why-text">
+              Dhaka-তে Same Day / Next Day। ঢাকার বাইরে ৪৮-৭২ ঘণ্টার মধ্যে।
+            </p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon">🎁</span>
+            <div class="why-title">Gift Wrapping</div>
+            <p class="why-text">
+              সুন্দর gift packaging-এ পাঠানো হয়। কাউকে gift করলে extra charge
+              নেই।
+            </p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon">🔒</span>
+            <div class="why-title">Safe Packaging</div>
+            <p class="why-text">
+              কাচের বোতল যাতে না ভাঙে সেজন্য বিশেষ bubble wrap packaging ব্যবহার
+              করা হয়।
+            </p>
+          </div>
+          <div class="why-card reveal">
+            <span class="why-icon">💬</span>
+            <div class="why-title">সার্বক্ষণিক Support</div>
+            <p class="why-text">
+              WhatsApp-এ যেকোনো প্রশ্ন করো। আমরা সকাল ৯টা থেকে রাত ১০টা সক্রিয়
+              আছি।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ── -->
+    <section class="how-section" id="how">
+      <div class="container">
+        <span class="section-label reveal">✦ কিভাবে Order করবে</span>
+        <h2 class="section-title reveal">মাত্র <em>৪টি ধাপে</em> Order</h2>
+        <div class="divider reveal">
+          <div class="divider-line"></div>
+          <div class="divider-dot"></div>
+          <div class="divider-line"></div>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">১</div>
+            <div class="step-title">Product বেছে নাও</div>
+            <p class="step-text">
+              তোমার পছন্দের product বেছে নাও — Mini, Large, অথবা Gift Pack।
+            </p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">২</div>
+            <div class="step-title">Inbox বা WhatsApp করো</div>
+            <p class="step-text">
+              Facebook Inbox অথবা WhatsApp-এ নাম, ঠিকানা ও quantity জানাও।
+            </p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">৩</div>
+            <div class="step-title">Confirm হলেই Dispatch</div>
+            <p class="step-text">
+              Order confirm হওয়ার ২৪ ঘণ্টার মধ্যে Courier-এ পাঠিয়ে দেওয়া হবে।
+            </p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">৪</div>
+            <div class="step-title">পেয়ে Cash দাও</div>
+            <p class="step-text">
+              Product পেয়ে Delivery Man-কে Cash দাও। আগে কোনো payment নেই।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── REVIEWS ── -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <span class="section-label reveal">✦ Customer Reviews</span>
+        <h2 class="section-title reveal">তারা <em>কী বলেন</em></h2>
+        <div class="divider reveal">
+          <div class="divider-line"></div>
+          <div class="divider-dot"></div>
+          <div class="divider-line"></div>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "আমার bedroom-এর কোণে রেখেছি — রাতে এত সুন্দর লাগে! আলো একদম নরম,
+              চোখে লাগে না। Gift হিসেবেও দিয়েছি বান্ধবীকে, সেও অনেক খুশি।"
+            </p>
+            <div class="review-author">Tania Islam</div>
+            <div class="review-location">Dhaka, Mirpur</div>
+          </div>
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Gift pack-টা অনেক সুন্দর ছিল। Packaging দেখে মনেই হয়নি এত কম
+              দামে এত সুন্দর জিনিস পাব। Fast delivery, Cash on Delivery — সব
+              মিলিয়ে ১০/১০।"
+            </p>
+            <div class="review-author">Rafiqul Hasan</div>
+            <div class="review-location">Chittagong</div>
+          </div>
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Anniversary-তে ঘর সাজানোর জন্য কিনেছিলাম। Room Decor Pack-এর
+              তিনটা বোতল একসাথে রাখতে দেখতে অসাধারণ লাগে। আরও order করব।"
+            </p>
+            <div class="review-author">Nusrat Jahan</div>
+            <div class="review-location">Sylhet</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ORDER / CTA ── -->
+    <section class="order-section" id="order">
+      <div class="container">
+        <span
+          class="section-label"
+          style="display: block; text-align: center; margin-bottom: 0.6rem"
+          >✦ Order Now</span
+        >
+        <h2 class="section-title" style="text-align: center">
+          আজই <em>আলো আনো</em> ঘরে
+        </h2>
+        <p class="order-desc">
+          Number দাও — আমরা details জেনে নেব। অথবা সরাসরি WhatsApp করো।
+        </p>
+
+        <div class="order-form">
+          <input
+            type="tel"
+            class="order-input"
+            placeholder="তোমার WhatsApp নম্বর লেখো..."
+            id="phoneInput"
+          />
+          <button class="order-submit" onclick="submitOrder()">
+            Order করো →
+          </button>
+        </div>
+        <p class="order-note">
+          ✔ Cash on Delivery &nbsp;·&nbsp; ✔ সারা বাংলাদেশ &nbsp;·&nbsp; ✔ Safe
+          Packaging
+        </p>
+
+        <div style="margin-top: 1.5rem">
+          <a
+            href="https://wa.me/8801560067719?text=আমি%20গল্পবাতি%20থেকে%20LED%20Bottle%20Light%20order%20করতে%20চাই"
+            class="whatsapp-btn"
+            target="_blank"
+          >
+            💬 WhatsApp-এ Order করো
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">
+            গল্পবাতি <span>GOLPO-BATI · LED CORK BOTTLE LIGHTS</span>
+          </div>
+          <p class="footer-about">
+            আলোয় ভরা মুহূর্তের দোকান। Bangladesh-এর সেরা LED Cork Bottle Light
+            shop — premium quality, fast delivery, cash on delivery.
+          </p>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#products">Products</a></li>
+            <li><a href="#why">কেন আমরা</a></li>
+            <li><a href="#how">কিভাবে Order</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#order">Order Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <div class="footer-heading">যোগাযোগ</div>
+          <p>📍 Dhaka, Bangladesh</p>
+          <p>⏰ সকাল ৯টা — রাত ১০টা</p>
+          <p>💬 <a href="https://wa.me/8801560067719">WhatsApp করো</a></p>
+          <p>
+            📘
+            <a href="https://www.facebook.com/profile.php?id=61589463144475"
+              >Facebook Page</a
+            >
+          </p>
+          <p>
+            📧
+            <a href="mailto:golpobatisdp@gmail.com">golpobatisdp@gmail.com</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 গল্পবাতি | Golpo-Bati. All rights reserved.</p>
+        <div class="footer-social">
+          <a
+            href="https://www.facebook.com/profile.php?id=61589463144475"
+            class="social-link"
+            title="Facebook"
+            >f</a
+          >
+          <a
+            href="https://wa.me/8801560067719"
+            class="social-link"
+            title="WhatsApp"
+            >W</a
+          >
+          <a href="https://instagram.com/" class="social-link" title="Instagram"
+            >ig</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Custom cursor
+      const cursor = document.getElementById("cursor");
+      document.addEventListener("mousemove", (e) => {
+        cursor.style.left = e.clientX + "px";
+        cursor.style.top = e.clientY + "px";
+      });
+
+      // Nav scroll
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // Hamburger
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("navLinks");
+      hamburger.addEventListener("click", () =>
+        navLinks.classList.toggle("open"),
+      );
+      navLinks
+        .querySelectorAll("a")
+        .forEach((a) =>
+          a.addEventListener("click", () => navLinks.classList.remove("open")),
+        );
+
+      // Particles
+      function createParticles() {
+        const container = document.getElementById("particles");
+        for (let i = 0; i < 28; i++) {
+          const p = document.createElement("div");
+          p.className = "particle";
+          const size = Math.random() * 4 + 2;
+          p.style.cssText = `
+        width:${size}px; height:${size}px;
+        left:${Math.random() * 100}%;
+        bottom:${Math.random() * 30}%;
+        animation-duration:${Math.random() * 8 + 6}s;
+        animation-delay:${Math.random() * 8}s;
+        opacity:${Math.random() * 0.7 + 0.1};
+      `;
+          container.appendChild(p);
+        }
+      }
+      createParticles();
+
+      // Scroll reveal
+      const revealEls = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e, i) => {
+            if (e.isIntersecting) {
+              setTimeout(() => e.target.classList.add("visible"), i * 80);
+              observer.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      revealEls.forEach((el) => observer.observe(el));
+
+      // Order submit
+      function submitOrder() {
+        const phone = document.getElementById("phoneInput").value.trim();
+        if (!phone) {
+          alert("অনুগ্রহ করে তোমার WhatsApp নম্বর দাও।");
+          return;
+        }
+        const msg = encodeURIComponent(
+          `হ্যালো গল্পবাতি! আমি LED Bottle Light order করতে চাই। আমার নম্বর: ${phone}`,
+        );
+        window.open(`https://wa.me/8801560067719?text=${msg}`, "_blank");
+      }
+
+      // Smooth active nav link
+      const sections = document.querySelectorAll("section[id]");
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((s) => {
+          if (window.scrollY >= s.offsetTop - 120) current = s.id;
+        });
+        document.querySelectorAll(".nav-links a").forEach((a) => {
+          a.style.color =
+            a.getAttribute("href") === `#${current}` ? "var(--gold)" : "";
+        });
+      });
+    </script>
+  </body>
+</html>
